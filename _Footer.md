@@ -1,0 +1,1 @@
+This is a footnote for the wiki first page
